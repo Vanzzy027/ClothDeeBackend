@@ -1,0 +1,51 @@
+@baseUrl = http://localhost:3000
+
+### Register a user
+POST {{baseUrl}}/api/login/register
+Content-Type: application/json
+
+{
+  "username": "dee",
+  "password": "1234"
+}
+
+### Login
+POST {{baseUrl}}/api/login
+Content-Type: application/json
+
+{
+  "username": "dee",
+  "password": "1234"
+}
+
+### Save address
+POST {{baseUrl}}/api/address
+Content-Type: application/json
+
+{
+  "username": "dee",
+  "address": "Nairobi, Kenya"
+}
+
+### Place order
+POST {{baseUrl}}/api/order
+Content-Type: application/json
+
+{
+  "username": "dee",
+  "cart": [
+    { "id": "1", "quantity": 2 },
+    { "id": "2", "quantity": 1 }
+  ],
+  "total": 7500
+}
+
+
+### Get all users
+GET http://localhost:3000/api/login/users
+
+### Get all addresses
+GET http://localhost:3000/api/address/all
+
+### Get all orders
+GET http://localhost:3000/api/order/all
