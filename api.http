@@ -5,7 +5,7 @@ POST {{baseUrl}}/api/login/register
 Content-Type: application/json
 
 {
-  "username": "dee",
+  "username": "Dee1",
   "password": "1234"
 }
 
@@ -14,7 +14,7 @@ POST {{baseUrl}}/api/login
 Content-Type: application/json
 
 {
-  "username": "dee",
+  "username": "Dee1",
   "password": "1234"
 }
 
@@ -49,3 +49,8 @@ GET http://localhost:3000/api/address/all
 
 ### Get all orders
 GET http://localhost:3000/api/order/all
+
+
+
+### Get all orders
+GET http://localhost:3000/api/order/2
