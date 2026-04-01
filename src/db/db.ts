@@ -1,32 +1,3 @@
-// ///cloud
-
-// const mysql = require('mysql2');
-
-// // Create MySQL connection
-// const connection = mysql.createConnection({
-//   host: 'clothdee-app-server.mysql.database.azure.com',
-//   user: 'mbtpsorckn@clothdee-app-server',
-//   password: 'Amrit@254', // Replace with your actual password
-//   database: 'clothdee-app-database',
-//   ssl: {
-//     rejectUnauthorized: true
-//   }
-// });
-
-// // Connect and test
-// connection.connect(err => {
-//   if (err) {
-//     console.error('Database connection failed:', err.stack);
-//     return;
-//   }
-//   console.log('Connected to Azure MySQL as ID', connection.threadId);
-// });
-
-// module.exports = connection;
-
-
-
-
 //local
 import sql from 'mssql'
 
